@@ -1,6 +1,6 @@
 ---
 name: sigmaos-rebuild-maintenance
-description: Maintain SigmaOS-rebuild (sigmaos): Maintain SigmaOS-rebuild implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-rebuild (sigmaos): Maintain SigmaOS-rebuild implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-rebuild Maintenance & Parity Skill
