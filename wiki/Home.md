@@ -4,7 +4,7 @@ see docs/FUTURE_PLAN_DISTROS.md in the main.
 
 ## Overview
 
-`SigmaOS-rebuild` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-rebuild` — Declarative system rebuild engine (NixOS-style) — profile standard/validate/describe/execute, kernel and saved-state records. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
