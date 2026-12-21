@@ -1,6 +1,6 @@
 # SigmaOS-rebuild Component Wiki
 
-SigmaOS SigmaOS-rebuild component
+Declarative system rebuild engine (NixOS-style) — profile standard/validate/describe/execute, kernel and saved-state records
 
 ## Overview
 
