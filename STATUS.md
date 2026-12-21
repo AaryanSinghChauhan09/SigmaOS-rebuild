@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS -rebuild component
+- **Description:** Declarative system rebuild engine (NixOS-style) — profile standard/validate/describe/execute, kernel and saved-state records
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `rebuild` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
