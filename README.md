@@ -1,6 +1,6 @@
 # SigmaOS-rebuild
 
-- **Description:** see docs/FUTURE_PLAN_DISTROS.md in the main
+- **Description:** Declarative system rebuild engine (NixOS-style) — profile standard/validate/describe/execute, kernel and saved-state records
 - **Kind:** component
 - **Language:** Rust · **Maturity:** unknown
 - **Implementation:** Rust crate — 2 source file(s), ~395 non-empty LOC

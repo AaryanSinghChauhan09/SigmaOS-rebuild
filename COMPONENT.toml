@@ -1,6 +1,6 @@
 [component]
 name = "rebuild"
-description = "see docs/FUTURE_PLAN_DISTROS.md in the main"
+description = "Declarative system rebuild engine (NixOS-style) — profile standard/validate/describe/execute, kernel and saved-state records"
 id = "sigmaos-rebuild"
 kind = "component"
 license = "GPL-3.0-or-later"
