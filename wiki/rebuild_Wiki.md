@@ -6,7 +6,7 @@ Declarative system rebuild engine (NixOS-style) — profile standard/validate/de
 
 SigmaOS-rebuild is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-rebuild`
 
 **Depends on:** (none)
 
