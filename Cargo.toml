@@ -3,7 +3,7 @@ name = "sigmaos-rebuild"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS system rebuild orchestrator (initramfs, modules, bootloader, DKMS)"
+description = "Declarative system rebuild engine (NixOS-style) — profile standard/validate/describe/execute, kernel and saved-state records"
 
 [dependencies]
 serde = { version = "1.0", features = ["derive"] }
