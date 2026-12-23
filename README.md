@@ -2,9 +2,9 @@
 
 - **Description:** Declarative system rebuild engine (NixOS-style) — profile standard/validate/describe/execute, kernel and saved-state records
 - **Kind:** component
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~395 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `sigmaos-rebuild`
 
 ## Quick start
