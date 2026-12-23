@@ -5,6 +5,7 @@
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 2 source file(s), ~395 non-empty LOC
 - **Tests:** none detected
+- **Provides:** `sigmaos-rebuild`
 
 ## Quick start
 
