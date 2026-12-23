@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-rebuild` code, tests, manifests, or d
 | **Language** | unknown |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Not declared in COMPONENT.toml |
-| **Provides** | None declared |
+| **Provides** | "sigmaos-rebuild" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
