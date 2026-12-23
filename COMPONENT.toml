@@ -1,5 +1,5 @@
 [component]
-name = "rebuild"
+name = "SigmaOS-rebuild"
 description = "Declarative system rebuild engine (NixOS-style) — profile standard/validate/describe/execute, kernel and saved-state records"
 id = "sigmaos-rebuild"
 kind = "component"
