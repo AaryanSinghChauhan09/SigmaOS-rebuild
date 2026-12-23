@@ -3,6 +3,7 @@ name = "SigmaOS-rebuild"
 description = "Declarative system rebuild engine (NixOS-style) — profile standard/validate/describe/execute, kernel and saved-state records"
 id = "sigmaos-rebuild"
 kind = "component"
+language = "rust"
 license = "GPL-3.0-or-later"
 
 [component.metadata]
@@ -16,3 +17,4 @@ depends_on = []
 
 [maturity]
 status = "Implemented"
+test_evidence = "component-ci workflow runs fmt/clippy/build/test"
